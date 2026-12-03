@@ -1,6 +1,6 @@
-
-
 # Sparse APSP operation counts
+
+Benchmark code and experimental results for [*Report-and-Run: A Simple Optimal Algorithm for All-Pairs Shortest Paths in Sparse Graphs*](https://arxiv.org/abs/2612.03886) by Ken-ichi Kawarabayashi and Yu Kohara (arXiv:2612.03886).
 
 Run `python3 run.py --jobs 4` from this directory to reproduce the experiment. It requires a C++17 compiler and Python 3. Set `CXX` to select a compiler. Each worker processes one graph at a time. The default is one worker.
 
